@@ -12,7 +12,7 @@ def rotate_pdf_pages(input_pdf_path, output_pdf_path, pages_to_rotate, rotation_
     with open(output_pdf_path, 'wb') as output_file:
         writer.write(output_file)
     
-    print(f"Páginas {pages_to_rotate} rotacionadas em {rotation_angle} graus e salvas em {output_pdf_path}")
+    print(f"\n#########################################################################################\nPáginas {pages_to_rotate} rotacionadas em {rotation_angle} graus e salvas em {output_pdf_path}\n#########################################################################################\n")
     
 def main():
     parser = argparse.ArgumentParser(description='Rotaciona páginas específicas de um arquivo PDF.')
